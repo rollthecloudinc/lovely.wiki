@@ -1,1 +1,1 @@
-The complete overview of the RTC lovely universe.
+The complete visual overview of the RTC lovely universe.
